@@ -1,0 +1,27 @@
+{
+  "name": "motion-explainer-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "代码绘制的知识讲解视频模板与可复用画面工具",
+  "license": "MIT",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "still": "remotion still src/index.ts StyleFrame out/style-frame.png --gl=angle",
+    "render": "remotion render src/index.ts Demo out/demo.mp4 --gl=angle --concurrency=1 --timeout=1800000"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.547",
+    "@remotion/google-fonts": "4.0.547",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "esbuild": "0.25.12",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.547",
+    "typescript": "5.9.3"
+  },
+  "sideEffects": [
+    "*.css"
+  ]
+}

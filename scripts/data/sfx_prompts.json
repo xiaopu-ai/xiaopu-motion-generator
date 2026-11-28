@@ -1,0 +1,266 @@
+[
+  {
+    "name": "ink-press",
+    "text": "A rubber printing plate with a thin layer of ink presses firmly once onto thick cotton paper, producing a short warm compressed thump and a tiny tacky release. One isolated event, no room echo, no voice or music. Dry, close-miked.",
+    "sec": 0.8,
+    "influence": 0.6,
+    "n": 2,
+    "output": "ink-press.wav"
+  },
+  {
+    "name": "ink-roller",
+    "text": "A small rubber ink roller rolls once across smooth heavy paper, producing one brief soft tacky textured contact and stopping cleanly. One short continuous stroke, no mechanical squeak, no voice or music. Dry, close-miked.",
+    "sec": 1.0,
+    "influence": 0.6,
+    "n": 2,
+    "output": "ink-roller.wav"
+  },
+  {
+    "name": "paper-touch",
+    "text": "A single sheet of thick matte paper is placed gently flat on a wooden desk, producing a warm soft papery pat with a very small rustle. One contact only, no sliding, no voice or music. Dry, close-miked.",
+    "sec": 0.6,
+    "influence": 0.6,
+    "n": 2,
+    "output": "paper-touch.wav"
+  },
+  {
+    "name": "paper-touch-2",
+    "text": "A small stack of soft drawing paper is set down lightly on a desk once, producing a short cushioned papery tap with faint layered edges. One isolated contact, no long swish, no voice or music. Dry, close-miked.",
+    "sec": 0.7,
+    "influence": 0.6,
+    "n": 2,
+    "output": "paper-touch-2.wav"
+  },
+  {
+    "name": "card-tap",
+    "text": "A stiff matte index card lands gently face down on a desktop once, producing one light dry papery tap with a small rounded body. No repeated taps, no metallic click, no voice or music. Dry, close-miked.",
+    "sec": 0.5,
+    "influence": 0.6,
+    "n": 2,
+    "output": "card-tap.wav"
+  },
+  {
+    "name": "card-tap-2",
+    "text": "A thick cardboard card is placed lightly onto another card once, producing a muted compact card tap and a tiny edge flutter. One clean contact, no snap, no long rustle, no voice or music. Dry, close-miked.",
+    "sec": 0.6,
+    "influence": 0.6,
+    "n": 2,
+    "output": "card-tap-2.wav"
+  },
+  {
+    "name": "card-tap-3",
+    "text": "The rounded corner of a thick paper card touches a padded desktop once, producing a tiny short dry tick with a soft low body. One contact only, no ringing or sharp high click, no voice or music. Dry, close-miked.",
+    "sec": 0.5,
+    "influence": 0.6,
+    "n": 2,
+    "output": "card-tap-3.wav"
+  },
+  {
+    "name": "wood",
+    "text": "A small smooth wooden block is set down gently on a solid wooden table once, producing one warm short rounded wooden knock without resonance. No repeated bouncing, no ringing, no voice or music. Dry, close-miked.",
+    "sec": 0.6,
+    "influence": 0.6,
+    "n": 2,
+    "output": "wood.wav"
+  },
+  {
+    "name": "felt",
+    "text": "A small dense felt block drops a very short distance onto a padded desk once, producing a soft compact cushioned thump with a faint fibrous texture. One isolated contact, no booming bass, no voice or music. Dry, close-miked.",
+    "sec": 0.7,
+    "influence": 0.6,
+    "n": 2,
+    "output": "felt.wav"
+  },
+  {
+    "name": "cloth",
+    "text": "A folded piece of cotton cloth is placed lightly on a tabletop once, producing one brief soft fabric pat and a tiny close rustle. No long swish or wind, no repeated handling, no voice or music. Dry, close-miked.",
+    "sec": 0.8,
+    "influence": 0.6,
+    "n": 2,
+    "output": "cloth.wav"
+  },
+  {
+    "name": "card-sleeve",
+    "text": "A thick paper card slides a short distance into a matte paper sleeve and settles once, producing a restrained papery friction and a soft rounded stop. No plastic latch, no snap, no repeated movement, no voice or music. Dry, close-miked.",
+    "sec": 0.9,
+    "influence": 0.6,
+    "n": 2,
+    "output": "card-sleeve.wav"
+  },
+  {
+    "name": "soft-thud",
+    "text": "A small padded object lands on a dense cork mat once, producing one warm soft low-mid thud with a short natural decay. No sub-bass boom, no reverb, no second impact, no voice or music. Dry, close-miked.",
+    "sec": 0.7,
+    "influence": 0.6,
+    "n": 2,
+    "output": "soft-thud.wav"
+  },
+  {
+    "name": "soft-thud-2",
+    "text": "A compact fabric-covered block is pressed onto a padded wooden surface once, producing a short dense muffled thump with a gentle attack. No hollow boom, no sharp click, no repeated impacts, no voice or music. Dry, close-miked.",
+    "sec": 0.7,
+    "influence": 0.6,
+    "n": 2,
+    "output": "soft-thud-2.wav"
+  },
+  {
+    "name": "window-open",
+    "text": "A small matte paper panel lifts and settles into place once, suggesting a user interface window opening with one soft tactile papery pop. Short rounded contact, no electronic tone, no air swoosh, no voice or music. Dry, close-miked.",
+    "sec": 0.7,
+    "influence": 0.6,
+    "n": 2,
+    "output": "window-open.wav"
+  },
+  {
+    "name": "window-close",
+    "text": "A small paper panel folds closed onto a soft surface once, suggesting a user interface window closing with one muted tactile pat. Very short and gentle, no latch, no electronic tone or swoosh, no voice or music. Dry, close-miked.",
+    "sec": 0.6,
+    "influence": 0.6,
+    "n": 2,
+    "output": "window-close.wav"
+  },
+  {
+    "name": "pop",
+    "text": "A small soft rubber button is released once, producing a tiny rounded tactile pop with a quick dry decay. Friendly and restrained, no watery bubble, no musical pitch, no voice or music. Dry, close-miked.",
+    "sec": 0.5,
+    "influence": 0.6,
+    "n": 2,
+    "output": "pop.wav"
+  },
+  {
+    "name": "screen-tap",
+    "text": "A fingertip taps a matte glass touch surface gently once, producing a restrained short tactile tick with a soft body. No notification tone, no ring or sharp high click, no voice or music. Dry, close-miked.",
+    "sec": 0.5,
+    "influence": 0.6,
+    "n": 2,
+    "output": "screen-tap.wav"
+  },
+  {
+    "name": "token-split",
+    "text": "Two small thick cardboard tokens separate with one tiny dry paper-edge flick and come to rest, producing a brief clean soft split tick. One event only, no scissors or metal, no voice or music. Dry, close-miked.",
+    "sec": 0.6,
+    "influence": 0.6,
+    "n": 2,
+    "output": "token-split.wav"
+  },
+  {
+    "name": "typing",
+    "text": "Fingers type one short restrained phrase on a quiet low-profile keyboard, producing a gentle irregular run of soft muted key taps and then stopping cleanly. No loud spacebar or mouse clicks, no voice or music. Dry, close-miked.",
+    "sec": 2.0,
+    "influence": 0.6,
+    "n": 2,
+    "output": "typing.wav"
+  },
+  {
+    "name": "rubber-stamp",
+    "text": "A small wooden rubber stamp presses once onto a thick pad of paper, producing a solid compact rubbery thump and a faint paper contact. One press only, no squeak or long release, no voice or music. Dry, close-miked.",
+    "sec": 0.7,
+    "influence": 0.6,
+    "n": 2,
+    "output": "rubber-stamp.wav"
+  },
+  {
+    "name": "gray-out",
+    "text": "A dense felt pad is pressed gently onto a cork surface once, producing a tiny low muted pat that fades quickly, suitable for a visual item becoming inactive. No synthetic tone or air sweep, no voice or music. Dry, close-miked.",
+    "sec": 0.6,
+    "influence": 0.6,
+    "n": 2,
+    "output": "gray-out.wav"
+  },
+  {
+    "name": "clippings",
+    "text": "A small paper clipping is placed onto a stack of cardstock once, producing one crisp but gentle papery pat and a tiny edge shuffle. No long rustle or tearing, no repeated movement, no voice or music. Dry, close-miked.",
+    "sec": 0.6,
+    "influence": 0.6,
+    "n": 2,
+    "output": "clippings.wav"
+  },
+  {
+    "name": "money-count",
+    "text": "A small stack of generic paper notes is counted by flicking just a few edges in one brief run, producing close dry soft paper ticks and then stopping. No coins, no register, no voice or music. Dry, close-miked.",
+    "sec": 1.5,
+    "influence": 0.6,
+    "n": 2,
+    "output": "money-count.wav"
+  },
+  {
+    "name": "tick-clock",
+    "text": "A small wooden clock mechanism makes one short subdued mechanical tick, with a warm dry body and no ringing. One isolated tick only, no repeated ticking or clock ambience, no voice or music. Dry, close-miked.",
+    "sec": 0.5,
+    "influence": 0.6,
+    "n": 2,
+    "output": "tick-clock.wav"
+  },
+  {
+    "name": "chap-hit",
+    "text": "A dense wooden title block lands firmly onto a felt-covered workbench once, producing a short warm weighted chapter accent with a clean dry ending. One impact only, no cinematic boom or metallic ring, no voice or music. Dry, close-miked.",
+    "sec": 1.0,
+    "influence": 0.6,
+    "n": 2,
+    "output": "chap-hit.wav"
+  },
+  {
+    "name": "chap-page-1",
+    "text": "One thick paper page turns over and settles flat in a large notebook, producing a single brief warm paper fold and a soft landing pat. One turn only, no fluttering series or wind, no voice or music. Dry, close-miked.",
+    "sec": 1.0,
+    "influence": 0.6,
+    "n": 2,
+    "output": "chap-page-1.wav"
+  },
+  {
+    "name": "chap-page-2",
+    "text": "One heavy matte cardstock divider is turned and laid flat once, producing a short low papery flex followed by a gentle compact contact. One continuous page turn, no tearing, no voice or music. Dry, close-miked.",
+    "sec": 1.1,
+    "influence": 0.6,
+    "n": 2,
+    "output": "chap-page-2.wav"
+  },
+  {
+    "name": "chap-swell",
+    "text": "A soft felt brush makes one short increasing-pressure stroke across textured paper, building a warm low-mid friction swell and stopping gently before a new chapter. No bright hiss, no long tail, no voice or music. Dry, close-miked.",
+    "sec": 1.4,
+    "influence": 0.6,
+    "n": 2,
+    "output": "chap-swell.wav"
+  },
+  {
+    "name": "sus-drone",
+    "text": "A dense rubber sheet is drawn slowly and smoothly across rough cork in one sustained action, producing a quiet restrained low-mid textured tension sound with a steady body and soft ending. No distinct pitch, no voices, no music or melody. Dry, close-miked.",
+    "sec": 3.0,
+    "influence": 0.6,
+    "n": 2,
+    "output": "sus-drone.wav"
+  },
+  {
+    "name": "sus-hit-2",
+    "text": "A small padded wooden object lands once onto a dense rubber mat, producing one deep restrained short tactile punctuation with a subtle rough texture and a dry decay. No explosive bass, no ringing, no second hit, no voice or music. Dry, close-miked.",
+    "sec": 1.0,
+    "influence": 0.6,
+    "n": 2,
+    "output": "sus-hit-2.wav"
+  },
+  {
+    "name": "swoosh",
+    "text": "A small soft fabric panel moves quickly past the microphone once, producing a warm restrained short midrange swoosh with a gentle rounded ending. No bright hiss, no sub-bass, no repeated movement, no voice or music. Dry, close-miked.",
+    "sec": 0.8,
+    "influence": 0.6,
+    "n": 2,
+    "output": "swoosh.wav"
+  },
+  {
+    "name": "snap",
+    "text": "A small stiff paper tab flexes and snaps back once, producing one short compact dry papery snap with a soft body. No metallic ringing, no harsh crack, no repeated clicks, no voice or music. Dry, close-miked.",
+    "sec": 0.5,
+    "influence": 0.6,
+    "n": 2,
+    "output": "snap.wav"
+  },
+  {
+    "name": "impact",
+    "text": "A compact padded wooden block lands firmly on a cork mat once, producing one warm dense short impact with a soft top end and a quick decay. No cinematic boom, no echo, no second hit, no voice or music. Dry, close-miked.",
+    "sec": 0.8,
+    "influence": 0.6,
+    "n": 2,
+    "output": "impact.wav"
+  }
+]

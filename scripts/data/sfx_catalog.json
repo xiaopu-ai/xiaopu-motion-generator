@@ -1,0 +1,886 @@
+{
+ "schema_version": 1,
+ "pools": {
+  "hero_slam": [
+   [
+    "ink-press.wav",
+    "peak",
+    0,
+    null,
+    "ink"
+   ],
+   [
+    "soft-thud-2.wav",
+    "peak",
+    0,
+    null,
+    "thud"
+   ],
+   [
+    "felt.wav",
+    "peak",
+    0,
+    null,
+    "felt"
+   ]
+  ],
+  "text_wipe": [
+   [
+    "paper-touch.wav",
+    "peak",
+    0,
+    null,
+    "paper"
+   ],
+   [
+    "card-tap-2.wav",
+    "peak",
+    0,
+    null,
+    "card"
+   ],
+   [
+    "wood.wav",
+    "peak",
+    0,
+    null,
+    "wood"
+   ]
+  ],
+  "text_rise": [
+   [
+    "wood.wav",
+    "peak",
+    0,
+    null,
+    "wood"
+   ],
+   [
+    "paper-touch.wav",
+    "peak",
+    0,
+    null,
+    "paper"
+   ],
+   [
+    "card-tap-2.wav",
+    "peak",
+    0,
+    null,
+    "card"
+   ],
+   [
+    "felt.wav",
+    "peak",
+    0,
+    null,
+    "felt"
+   ]
+  ],
+  "pop": [
+   [
+    "pop.wav",
+    "peak",
+    0,
+    null,
+    "ui"
+   ],
+   [
+    "card-tap.wav",
+    "peak",
+    0,
+    null,
+    "card"
+   ]
+  ],
+  "win_open": [
+   [
+    "paper-touch-2.wav",
+    "peak",
+    0,
+    null,
+    "paper"
+   ],
+   [
+    "card-tap.wav",
+    "peak",
+    0,
+    null,
+    "card"
+   ],
+   [
+    "screen-tap.wav",
+    "peak",
+    0,
+    null,
+    "ui3"
+   ],
+   [
+    "felt.wav",
+    "peak",
+    0,
+    null,
+    "felt"
+   ]
+  ],
+  "win_close": [],
+  "layer_slide": [
+   [
+    "card-tap-2.wav",
+    "peak",
+    0,
+    null,
+    "card"
+   ],
+   [
+    "paper-touch-2.wav",
+    "peak",
+    0,
+    null,
+    "paper"
+   ],
+   [
+    "wood.wav",
+    "peak",
+    0,
+    null,
+    "wood"
+   ]
+  ],
+  "layer_rise": [
+   [
+    "card-tap.wav",
+    "peak",
+    0,
+    null,
+    "card"
+   ],
+   [
+    "paper-touch-2.wav",
+    "peak",
+    0,
+    null,
+    "paper"
+   ],
+   [
+    "wood.wav",
+    "peak",
+    0,
+    null,
+    "wood"
+   ]
+  ],
+  "stack_merge": [
+   [
+    "soft-thud-2.wav",
+    "peak",
+    0,
+    null,
+    "thud"
+   ],
+   [
+    "felt.wav",
+    "peak",
+    0,
+    null,
+    "felt"
+   ]
+  ],
+  "cam_dive": [
+   [
+    "w-push.wav",
+    "peak",
+    0,
+    null,
+    "air"
+   ]
+  ],
+  "cam_move": [
+   [
+    "w-long.wav",
+    "fast",
+    0,
+    null,
+    "air"
+   ],
+   [
+    "w-mid.wav",
+    "fast",
+    0,
+    null,
+    "air"
+   ]
+  ],
+  "count": [
+   [
+    "tock-1.wav",
+    "peak",
+    0,
+    null,
+    "tock"
+   ],
+   [
+    "tock-2.wav",
+    "peak",
+    0,
+    null,
+    "tock"
+   ],
+   [
+    "tock-3.wav",
+    "peak",
+    0,
+    null,
+    "tock"
+   ]
+  ],
+  "bar_grow": [
+   [
+    "fill.wav",
+    "span",
+    -3,
+    2500,
+    "brush"
+   ]
+  ],
+  "ring": [
+   [
+    "token-split.wav",
+    "peak",
+    0,
+    3500,
+    "split"
+   ]
+  ],
+  "sweep": [],
+  "typing": [
+   [
+    "typing.wav",
+    "span",
+    -6,
+    2200,
+    "typing"
+   ]
+  ],
+  "click": [
+   [
+    "screen-tap.wav",
+    "peak",
+    0,
+    null,
+    "ui3"
+   ],
+   [
+    "card-tap-3.wav",
+    "peak",
+    0,
+    null,
+    "card3"
+   ]
+  ],
+  "step": [
+   [
+    "card-tap-3.wav",
+    "peak",
+    0,
+    null,
+    "card3"
+   ],
+   [
+    "tock-2.wav",
+    "peak",
+    0,
+    null,
+    "tock"
+   ],
+   [
+    "wood.wav",
+    "peak",
+    0,
+    null,
+    "wood"
+   ]
+  ],
+  "flip": [
+   [
+    "paper-touch-2.wav",
+    "peak",
+    0,
+    null,
+    "paper"
+   ],
+   [
+    "card-tap-2.wav",
+    "peak",
+    0,
+    null,
+    "card"
+   ]
+  ],
+  "footage_in": [
+   [
+    "card-tap-2.wav",
+    "peak",
+    0,
+    null,
+    "card"
+   ],
+   [
+    "felt.wav",
+    "peak",
+    0,
+    null,
+    "felt"
+   ]
+  ],
+  "exit": [],
+  "shot_in": [
+   [
+    "w-mid.wav",
+    "fast",
+    0,
+    null,
+    "air"
+   ]
+  ],
+  "stamp": [
+   [
+    "rubber-stamp.wav",
+    "peak",
+    0,
+    null,
+    "stamp"
+   ]
+  ],
+  "dim": [
+   [
+    "gray-out.wav",
+    "peak",
+    0,
+    null,
+    "dim"
+   ]
+  ],
+  "other": [
+   [
+    "card-tap.wav",
+    "peak",
+    0,
+    null,
+    "card"
+   ],
+   [
+    "wood.wav",
+    "peak",
+    0,
+    null,
+    "wood"
+   ],
+   [
+    "soft-thud-2.wav",
+    "peak",
+    0,
+    null,
+    "thud"
+   ]
+  ],
+  "cascade_cards": [
+   [
+    "clippings.wav",
+    "span",
+    -3,
+    2200,
+    "clip"
+   ]
+  ],
+  "slider": [
+   [
+    "fill.wav",
+    "span",
+    -3,
+    2500,
+    "brush"
+   ]
+  ],
+  "ring_draw": [
+   [
+    "fill.wav",
+    "span",
+    -3,
+    3000,
+    "brush"
+   ]
+  ],
+  "cascade_light": [],
+  "literal": [
+   [
+    null,
+    "peak",
+    0,
+    6000,
+    "literal"
+   ]
+  ],
+  "list_end": [
+   [
+    "felt.wav",
+    "peak",
+    -1,
+    null,
+    "felt"
+   ],
+   [
+    "soft-thud-2.wav",
+    "peak",
+    -1,
+    null,
+    "thud"
+   ],
+   [
+    "paper-touch.wav",
+    "peak",
+    -1,
+    null,
+    "paper"
+   ]
+  ]
+ },
+ "targets": {
+  "hero_slam": [
+   -3,
+   -1
+  ],
+  "text_wipe": [
+   -3,
+   -3
+  ],
+  "text_rise": [
+   -7,
+   -6
+  ],
+  "pop": [
+   -7,
+   -5
+  ],
+  "win_open": [
+   -3,
+   -3
+  ],
+  "win_close": [
+   -6,
+   -5
+  ],
+  "layer_slide": [
+   -6,
+   -4
+  ],
+  "layer_rise": [
+   -8,
+   -6
+  ],
+  "stack_merge": [
+   -5,
+   -3
+  ],
+  "cam_dive": [
+   -2,
+   -1
+  ],
+  "cam_move": [
+   -4,
+   -3
+  ],
+  "count": [
+   -9,
+   -8
+  ],
+  "bar_grow": [
+   -7,
+   -6
+  ],
+  "ring": [
+   -4,
+   -3
+  ],
+  "sweep": [
+   -8,
+   -6
+  ],
+  "typing": [
+   -8,
+   -7
+  ],
+  "click": [
+   -8,
+   -6
+  ],
+  "step": [
+   -9,
+   -7
+  ],
+  "flip": [
+   -7,
+   -5
+  ],
+  "footage_in": [
+   -4,
+   -3
+  ],
+  "exit": [
+   -6,
+   -5
+  ],
+  "shot_in": [
+   -4,
+   -3
+  ],
+  "stamp": [
+   -2,
+   -1
+  ],
+  "dim": [
+   -6,
+   -5
+  ],
+  "other": [
+   -6,
+   -5
+  ],
+  "cascade_cards": [
+   -7,
+   -5
+  ],
+  "slider": [
+   -8,
+   -7
+  ],
+  "ring_draw": [
+   -6,
+   -5
+  ],
+  "cascade_light": [
+   -6,
+   -5
+  ],
+  "literal": [
+   -6,
+   -5
+  ]
+ },
+ "weight_adjust": {
+  "1": -2.0,
+  "2": 0.0,
+  "3": 1.5
+ },
+ "duck": {
+  "1": -1.5,
+  "2": -3.0,
+  "3": -4.5
+ },
+ "priority": [
+  "slider",
+  "ring_draw",
+  "hero_slam",
+  "cam_dive",
+  "win_open",
+  "footage_in",
+  "shot_in",
+  "stack_merge",
+  "layer_slide",
+  "text_wipe",
+  "ring",
+  "bar_grow",
+  "stamp",
+  "click",
+  "typing",
+  "layer_rise",
+  "pop",
+  "flip",
+  "cascade_cards",
+  "cascade_light",
+  "sweep",
+  "step",
+  "count",
+  "text_rise",
+  "cam_move",
+  "exit",
+  "win_close",
+  "dim",
+  "other"
+ ],
+ "super_families": {
+  "card": "tap",
+  "card3": "tap",
+  "paper": "tap",
+  "wood": "tap",
+  "ui": "tap",
+  "ui3": "tap",
+  "tock": "tap",
+  "air": "swish",
+  "brush": "swish"
+ },
+ "super_gap_seconds": {
+  "tap": 1.2,
+  "swish": 3.0
+ },
+ "categories": {
+  "ink": "thump",
+  "thud": "thump",
+  "felt": "thump",
+  "wood": "thump",
+  "paper": "thump",
+  "paperstack": "thump",
+  "stamp": "thump",
+  "dim": "thump",
+  "card": "click",
+  "card3": "click",
+  "ui": "click",
+  "ui3": "click",
+  "clip": "click",
+  "typing": "click",
+  "split": "click",
+  "tock": "click",
+  "literal": "click",
+  "air": "swish",
+  "brush": "swish"
+ },
+ "repeat_seconds": {
+  "file": 5,
+  "family": 1,
+  "category": 3,
+  "pitch": 10
+ },
+ "description": "每个池条目为 [文件（相对 public/sfx）, 对位 peak/fast/start/span, 相对目标电平 dB, 低通 Hz 或 null, 材质家族]；swish 保留定版更严格的 6 秒间隔。",
+ "sounds": [
+  {
+   "id": "card-sleeve",
+   "file": "card-sleeve.wav",
+   "source": "generated"
+  },
+  {
+   "id": "card-tap-2",
+   "file": "card-tap-2.wav",
+   "source": "generated"
+  },
+  {
+   "id": "card-tap-3",
+   "file": "card-tap-3.wav",
+   "source": "generated"
+  },
+  {
+   "id": "card-tap",
+   "file": "card-tap.wav",
+   "source": "generated"
+  },
+  {
+   "id": "chap-hit",
+   "file": "chap-hit.wav",
+   "source": "generated"
+  },
+  {
+   "id": "chap-page-1",
+   "file": "chap-page-1.wav",
+   "source": "generated"
+  },
+  {
+   "id": "chap-page-2",
+   "file": "chap-page-2.wav",
+   "source": "generated"
+  },
+  {
+   "id": "chap-swell",
+   "file": "chap-swell.wav",
+   "source": "generated"
+  },
+  {
+   "id": "clippings",
+   "file": "clippings.wav",
+   "source": "generated"
+  },
+  {
+   "id": "cloth",
+   "file": "cloth.wav",
+   "source": "generated"
+  },
+  {
+   "id": "felt",
+   "file": "felt.wav",
+   "source": "synthesized"
+  },
+  {
+   "id": "fill",
+   "file": "fill.wav",
+   "source": "synthesized"
+  },
+  {
+   "id": "gray-out",
+   "file": "gray-out.wav",
+   "source": "generated"
+  },
+  {
+   "id": "ink-press",
+   "file": "ink-press.wav",
+   "source": "generated"
+  },
+  {
+   "id": "ink-roller",
+   "file": "ink-roller.wav",
+   "source": "generated"
+  },
+  {
+   "id": "money-count",
+   "file": "money-count.wav",
+   "source": "generated"
+  },
+  {
+   "id": "paper-touch-2",
+   "file": "paper-touch-2.wav",
+   "source": "generated"
+  },
+  {
+   "id": "paper-touch",
+   "file": "paper-touch.wav",
+   "source": "generated"
+  },
+  {
+   "id": "pop",
+   "file": "pop.wav",
+   "source": "generated"
+  },
+  {
+   "id": "rise-1",
+   "file": "rise-1.wav",
+   "source": "synthesized"
+  },
+  {
+   "id": "rise-2",
+   "file": "rise-2.wav",
+   "source": "synthesized"
+  },
+  {
+   "id": "rise-3",
+   "file": "rise-3.wav",
+   "source": "synthesized"
+  },
+  {
+   "id": "rubber-stamp",
+   "file": "rubber-stamp.wav",
+   "source": "generated"
+  },
+  {
+   "id": "screen-tap",
+   "file": "screen-tap.wav",
+   "source": "generated"
+  },
+  {
+   "id": "soft-thud-2",
+   "file": "soft-thud-2.wav",
+   "source": "generated"
+  },
+  {
+   "id": "soft-thud",
+   "file": "soft-thud.wav",
+   "source": "generated"
+  },
+  {
+   "id": "sus-drone",
+   "file": "sus-drone.wav",
+   "source": "generated"
+  },
+  {
+   "id": "sus-hit-2",
+   "file": "sus-hit-2.wav",
+   "source": "generated"
+  },
+  {
+   "id": "sweep-2",
+   "file": "sweep-2.wav",
+   "source": "synthesized"
+  },
+  {
+   "id": "sweep",
+   "file": "sweep.wav",
+   "source": "synthesized"
+  },
+  {
+   "id": "tick-clock",
+   "file": "tick-clock.wav",
+   "source": "generated"
+  },
+  {
+   "id": "tock-1",
+   "file": "tock-1.wav",
+   "source": "synthesized"
+  },
+  {
+   "id": "tock-2",
+   "file": "tock-2.wav",
+   "source": "synthesized"
+  },
+  {
+   "id": "tock-3",
+   "file": "tock-3.wav",
+   "source": "synthesized"
+  },
+  {
+   "id": "token-split",
+   "file": "token-split.wav",
+   "source": "generated"
+  },
+  {
+   "id": "typing",
+   "file": "typing.wav",
+   "source": "generated"
+  },
+  {
+   "id": "w-down",
+   "file": "w-down.wav",
+   "source": "synthesized"
+  },
+  {
+   "id": "w-long",
+   "file": "w-long.wav",
+   "source": "synthesized"
+  },
+  {
+   "id": "w-mid-2",
+   "file": "w-mid-2.wav",
+   "source": "synthesized"
+  },
+  {
+   "id": "w-mid",
+   "file": "w-mid.wav",
+   "source": "synthesized"
+  },
+  {
+   "id": "w-push",
+   "file": "w-push.wav",
+   "source": "synthesized"
+  },
+  {
+   "id": "w-short-2",
+   "file": "w-short-2.wav",
+   "source": "synthesized"
+  },
+  {
+   "id": "w-short",
+   "file": "w-short.wav",
+   "source": "synthesized"
+  },
+  {
+   "id": "wood",
+   "file": "wood.wav",
+   "source": "synthesized"
+  }
+ ],
+ "layers": {
+  "hero_slam": {
+   "ink": [
+    {
+     "file": "soft-thud.wav",
+     "relative_db": -3.0
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,8 @@
+node_modules/
+out/
+.remotion/
+dist/
+*.tsbuildinfo
+.DS_Store
+
+build/

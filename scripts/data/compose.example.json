@@ -1,0 +1,17 @@
+{
+ "_说明": "送 ElevenLabs 作曲接口的计划(scripts/music_gen.py 原样发送)。一条曲子只写一种情绪;全片各条用同一套乐器、同一个调。生成结果不一定照计划走,先用 bands.py 看结构,再让能听音频的模型描述一遍情绪。",
+ "composition_plan": {
+  "positive_global_styles": [
+   "cinematic documentary underscore for a Chinese explainer video; narrative; always leaves room for a voiceover; never busy",
+   "chamber ensemble: felt piano, harp, pizzicato and bowed strings",
+   "free tempo, slow, B minor",
+   "instrumental, no vocals"
+  ],
+  "negative_global_styles": ["vocals", "choir", "kick drum", "snare drum", "drum kit", "EDM", "epic trailer", "aggressive", "electric guitar", "brass", "glockenspiel", "celesta", "bells", "synth lead", "riser", "reverse cymbal", "tempo change", "fade out ending"],
+  "sections": [
+   {"section_name": "Uneasy", "positive_local_styles": ["uneasy and tense: sustained low strings, sparse low piano notes; something is wrong; no rhythm, no melody; restrained"], "negative_local_styles": ["drums"], "duration_ms": 40000, "lines": []},
+   {"section_name": "Suspense", "positive_local_styles": ["a soft, slow heartbeat-like pulse in the cello with high violin harmonics; waiting for an answer"], "negative_local_styles": ["drums"], "duration_ms": 40000, "lines": []},
+   {"section_name": "Weight", "positive_local_styles": ["slow descending piano chords over long string tones; a sobering realization"], "negative_local_styles": ["drums"], "duration_ms": 40000, "lines": []}
+  ]
+ }
+}

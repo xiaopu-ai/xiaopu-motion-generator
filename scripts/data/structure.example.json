@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "chapters": [
+    {"at": "segFrom('s03')", "sound": "chap-hit.wav", "target": [-4, -3], "duck_db": -6, "note": "新章画面真正切入的一帧"}
+  ],
+  "reveals": [
+    {"at": "segFrom('s03') + 36", "sound": "sus-hit-2.wav", "target": [-6, -2], "duck_db": -6, "note": "关键结果落定"}
+  ],
+  "suspense": [
+    {"at": "segFrom('s02') + 30", "sound": "sus-drone.wav", "target": [-14, -11], "duck_db": 0, "note": "问题抛出时铺一层悬疑底，声音峰对重词"}
+  ],
+  "drops": [
+    {"from": "segFrom('s03') - 20", "to": "segFrom('s03') + 2", "db": -9, "note": "揭晓前压低，不撤空"}
+  ],
+  "muffles": [
+    {"from": "segFrom('s02') + 12", "to": "segFrom('s02') + 72", "lowpass": 650, "db": -3, "ramp_frames": 12, "offset_frames": 6, "note": "问题变复杂时闷住，再打开"}
+  ],
+  "face_windows": [
+    {"from": 0, "to": 30}
+  ],
+  "ambience": [
+    {"from": "segFrom('s02') + 87", "to": "segFrom('s02') + 147", "file": "tick-clock.wav", "target_db": -16, "lowpass": 3500, "note": "物件自己的声音可比实拍切点早 3 帧"}
+  ],
+  "suppress_events": [
+    {"from": "segFrom('s03') + 90", "to": "segFrom('s03') + 108"}
+  ],
+  "literal_events": [
+    {"at": "segFrom('s03') + 96", "file": "wood.wav", "shot": "C", "weight": 2, "dur_frames": 8, "note": "画面标出 wood.wav 时就放同名文件"}
+  ],
+  "_notes": [
+    "所有声音路径相对 public/sfx，缺文件只警告并跳过。target 为 [说话时,停顿时] 相对人声 K 加权中位 dB。",
+    "帧号接受整数或 src/data.ts 表达式：segFrom、at / wordAt、cue、TOTAL_FRAMES、Math 等。",
+    "空数组可移除相应处理。literal_events 在 suppress_events 清场后加入，用于演示指定文件。"
+  ]
+}

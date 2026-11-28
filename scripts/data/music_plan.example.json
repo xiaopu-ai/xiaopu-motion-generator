@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "music_dir": "public/music",
+  "segments": [
+    {
+      "id": "m01",
+      "at": 0,
+      "cue": "curious",
+      "src": 2.0,
+      "trans": "start",
+      "note": "用轻巧的拨弦建立问题",
+      "version": 1,
+      "level_db": 1.0
+    },
+    {
+      "id": "m02",
+      "at": "segFrom('s02')",
+      "cue": "focused",
+      "src": 3.0,
+      "trans": "pause",
+      "note": "进入解释；转折自动吸到附近真实人声停顿",
+      "level_db": 0.0
+    },
+    {
+      "id": "m03",
+      "at": "segFrom('s03')",
+      "cue": "hopeful",
+      "src": 4.0,
+      "trans": "chapter",
+      "note": "进入答案，先收旧曲再起新曲；可设 align_end_chord 对齐收尾和弦",
+      "version": 1,
+      "align_end_chord": false,
+      "level_db": 0.5
+    }
+  ],
+  "_music_pick_example": {
+    "curious": {"v": 1},
+    "focused": {"v": 2, "file": "public/music/focused_v2.wav"},
+    "m02.src": 3.5,
+    "m03.v": 1
+  },
+  "_notes": [
+    "把 _music_pick_example 的值单独存为 work/music_pick.json，可按情绪选版本或用 段id.v / 段id.src 覆盖。",
+    "曲子命名 <cue>_v<version>.mp3，也支持 wav/flac/m4a/ogg；未指定版本默认 1。",
+    "接法：start / pause / xfade / strip / chapter / chapter_slow / reveal / pick。可选 transitions 覆盖 {out:[起帧,止帧],inn:[起帧,止帧]}，均相对转折。",
+    "src 为曲内起点秒；非 start 自动在附近 1.5 秒内找起音。align_end_chord=true 时自动找曲尾和弦。"
+  ]
+}
