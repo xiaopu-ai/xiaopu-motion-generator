@@ -23,7 +23,7 @@ xiaopu-motion-generator 环境自检
   -h, --help                     查看帮助
 必需：Node ≥18、ffmpeg+libx264、Python ≥3.9+numpy/Pillow/jieba、esbuild、Remotion。
 完整检查还会实际启动 Chrome（gl=angle）；不会下载浏览器、读取 .env 或调用生成接口。
-可选：cv2、ffprobe、FISH_API_KEY、ELEVENLABS_API_KEY、防休眠工具。
+可选：cv2、ffprobe、yt-dlp、FISH_API_KEY、ELEVENLABS_API_KEY、防休眠工具。
 NODE / PYTHON / FFMPEG / FFPROBE 可指定可执行文件；SK 指定 skill 目录。
 EOF
 }
@@ -71,6 +71,8 @@ if [ -n "${FF}" ] && "${FF}" -version >/dev/null 2>&1; then
 else bad '找不到可启动的 ffmpeg（放进 PATH 或设置 FFMPEG）'; fi
 FP="$(resolve_bin "${FFPROBE:-ffprobe}")"
 if [ -n "${FP}" ] && "${FP}" -version >/dev/null 2>&1; then ok 'ffprobe 可启动'; else note '没有 ffprobe，部分脚本会回退到 ffmpeg'; fi
+YD="$(resolve_bin "${YT_DLP:-yt-dlp}")"
+if [ -n "${YD}" ] && "${YD}" --version >/dev/null 2>&1; then ok "yt-dlp $("${YD}" --version)（可选，下载参考片）"; else note '没有 yt-dlp；下载参考片要 pip install -U "yt-dlp[default]"，或请用户录屏'; fi
 
 PY="$(resolve_bin "${PYTHON:-python3}")"
 if [ -n "${PY}" ]; then

@@ -33,6 +33,11 @@ npx remotion studio                             # 先看一眼自带的 Demo 合
 直接跑十一步,做出来的东西是没法看的。地基是两样(`references/breakdown.md`):
 
 1. **拆解好视频**:找几条做得好的讲解片,按 **画面、文本、声音、动效** 四样拆清楚——画面是几层拼出来的、字怎么叠、声音谁主谁次、动作踩在哪个字上。
+   ```bash
+   python3 "$SK/scripts/fetch_ref.py" "<链接或分享文案>" --out refs --name <年-月_类型_主题>   # 下载 + 登记来源
+   python3 "$SK/scripts/breakdown.py" refs/<名>.mp4 [--transcribe]                           # 切镜、联系表、文稿、.breakdown.md 骨架
+   ```
+   脚本只做量得出来的部分;你逐张读 `refs/<名>/shots/` 和 `sheet.jpg`,把骨架填完,动效用 `references/motion-vocab.md` 的词条名。下不了的片子请用户录屏放进 `refs/`,不去绕登录和风控。
 2. **沉淀成自己的库**:拆出来的东西写成规矩(`references/`)和效果(`template/src/kit/`),每做完一期,把这期踩的坑改进规矩里(改写旧条,不追加),免得下次再犯。
 
 这个 skill 自带的就是一份现成的地基;你的第一期可以直接用,之后按自己的口味改。
@@ -151,6 +156,7 @@ python3 $SK/scripts/timeline.py <proj> --order "s01,s02,P,s03,…"             #
 | `references/voice.md` | 人声:合成、校验、自己录、时间线 |
 | `references/visual.md` | 画面:分层、画面字不是字幕、多层字效、真素材优先、一个画面一个主体 |
 | `references/motion.md` | 动效:进出场、运镜、转场、节奏、跟口播对齐、不卡不闪 |
+| `references/motion-vocab.md` | 动效词汇表:拆解、分镜、代码注释统一叫法,对到模板里现成的组件 |
 | `references/audio.md` | 声音:三层主次、情绪配乐、换曲、音效配法、不复读、让位、响度 |
 | `references/compliance.md` | 平台合规:口播、画面、封面 |
 | `references/qa.md` | 自查:每段、整片、交付前跑哪些扫描 |

@@ -33,7 +33,7 @@ xiaopu-motion-generator/
 ├── SKILL.md      # 十一个环节:每一环做什么、谁来定
 ├── README.md
 ├── references/   # 规矩:写稿、画面、动效、声音、合规、自查、工程坑
-├── scripts/      # 合成人声、排时间线、配乐音效混音、审核台(review/)、检查
+├── scripts/      # 下载拆解参考片、合成人声、排时间线、配乐音效混音、审核台(review/)、检查
 ├── template/     # Remotion 模板工程 + 效果库
 └── LICENSE       # MIT
 ```
@@ -45,7 +45,7 @@ xiaopu-motion-generator/
 
 ## 准备
 
-需要 macOS 或 Linux(Windows 没测过),Node ≥ 18、ffmpeg、Python 3.9+。
+需要 macOS 或 Linux(Windows 没测过),Node ≥ 18、ffmpeg、Python 3.9+;下载参考片要 yt-dlp(可选)。
 
 装好 skill 以后,对 agent 说一句:
 
@@ -69,7 +69,33 @@ pip3 install numpy pillow jieba
 
 ## 安装
 
-把整个目录放到你的 agent 读 skill 的地方:
+任选一种。
+
+**1. 把仓库链接丢给 agent**(最省事,哪家都行):
+
+```
+把 https://github.com/xiaopu-ai/xiaopu-motion-generator 装成你的 skill,然后按 README 把环境装好。
+```
+
+**2. Claude Code 插件市场**:
+
+```bash
+claude plugin marketplace add xiaopu-ai/xiaopu-motion-generator
+```
+
+```bash
+claude plugin install xiaopu-motion-generator@xiaopu-motion-generator
+```
+
+会话里也可以用 `/plugin install xiaopu-motion-generator --marketplace xiaopu-ai/xiaopu-motion-generator`(Claude Code 2.1.275 起)。
+
+**3. `npx skills`**(支持 Claude Code、Codex 等多家,装的时候选):
+
+```bash
+npx skills add xiaopu-ai/xiaopu-motion-generator
+```
+
+**4. 手动**:把整个目录放到你的 agent 读 skill 的地方:
 
 | Agent | 项目里 | 用户目录 |
 |---|---|---|
@@ -82,6 +108,12 @@ git clone https://github.com/xiaopu-ai/xiaopu-motion-generator.git ~/.claude/ski
 ```
 
 然后对 agent 说「用 xiaopu-motion-generator 做一条讲 XX 的视频」。
+
+**建议一起装** Remotion 官方的 skill([remotion-dev/skills](https://github.com/remotion-dev/skills)):它教 agent 写对 Remotion 的 API;这个 skill 管的是流程、审美规矩和效果库,两者不重复。
+
+```bash
+npx skills add remotion-dev/skills
+```
 
 ## 许可
 

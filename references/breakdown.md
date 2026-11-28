@@ -9,9 +9,22 @@
 - 学质感、节奏、打法;选题、文案、动作编排自己原创,不照搬。
 - 🔴 不能只看别人给你的几张截图:截图是样本,不是全集。拿到参考就去找原片,全片逐镜过一遍再下结论。
 
+## 1½. 下载和机械拆解
+
+```bash
+python3 "$SK/scripts/fetch_ref.py" "<链接或整段分享文案>" --out refs --name 2026-01_讲解_某主题
+python3 "$SK/scripts/breakdown.py" refs/2026-01_讲解_某主题.mp4 --transcribe
+python3 "$SK/scripts/breakdown.py" refs/2026-01_讲解_某主题.mp4 --detail 12.5 18   # 某段 10fps 细看动作
+```
+
+- `fetch_ref.py` 走 yt-dlp(B 站、YouTube、TikTok、X 等),1080p 以内优先 H.264,下完查音视频流、在 `refs/SOURCES.md` 记来源。站点改版就先升级 yt-dlp;要登录、被判成机器人、抖音这类下不了的,请用户录屏,不读浏览器 cookie、不绕风控。
+- `breakdown.py` 产出 `refs/<名>/`:`meta.json`、`cuts.csv`(切点和镜长)、`shots/`(每镜首帧)、`sheet.jpg`(全片 2fps)、`transcript/`(逐句文稿,要 ElevenLabs key)和 `<名>.breakdown.md` 骨架(总体数字已填,逐镜表带缩略图)。
+- 一镜到底的片子场景检测抓不到切点:看 `sheet.jpg` 按动作分拍,或 `--scene 0.15` 调低阈值。
+- 参考片不进仓库(`.gitignore` 已排除 `refs/`)、不剪进自己的片子、不再分发;拆出来的文字是你自己的,可以留。
+
 ## 2. 拆什么:四样
 
-不能光觉得好看就完了,得顺着这四样挨个拆清楚。拆的时候逐帧抽图(`scripts/sheet.py` 出联系表),量数,不凭印象。
+不能光觉得好看就完了,得顺着这四样挨个拆清楚。拆的时候逐帧抽图(`scripts/sheet.py` 出联系表),量数,不凭印象。动效用 `motion-vocab.md` 的词条名记,看抽帧推断的缓动和音效位置标「推断」。
 
 ### 画面
 

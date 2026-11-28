@@ -1,0 +1,13 @@
+{
+  "name": "xiaopu-motion-generator",
+  "description": "xiaopu-motion-generator:从一个主题做出一条知识讲解视频的 Agent Skill",
+  "owner": { "name": "xiaopu-ai" },
+  "plugins": [
+    {
+      "name": "xiaopu-motion-generator",
+      "source": "./",
+      "description": "只给 AI 一个主题,做出一条知识讲解视频:口播稿、人声、Remotion 代码动画、配乐音效、字幕,十一个环节每一步由你拍板。",
+      "category": "productivity"
+    }
+  ]
+}
