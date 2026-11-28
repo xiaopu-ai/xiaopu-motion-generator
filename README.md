@@ -8,7 +8,7 @@
 
 口播、画面、配乐、音效、字幕都由 AI 来做。画面是 AI 写的 [Remotion](https://www.remotion.dev/) 代码逐帧画出来的，<br/>声音由 TTS 和生成模型做，最后在你自己的电脑上渲染成片。这种用代码做动画的做法，也叫 Vibe Motion。
 
-Claude Code &nbsp;·&nbsp; Codex &nbsp;·&nbsp; DeepSeek Harness
+任何能跑命令行的 Agent 工具都能用
 
 <sub>上面这段画面，出自用这套流程做的一期讲解视频，那一期讲的就是这套流程本身。</sub>
 
@@ -151,13 +151,13 @@ claude plugin install xiaopu-motion-generator@xiaopu-motion-generator
 
 会话里也可以用 `/plugin install xiaopu-motion-generator --marketplace xiaopu-ai/xiaopu-motion-generator`（Claude Code 2.1.275 起）。
 
-**npx skills**（支持 Claude Code、Codex 等多家，装的时候选）
+**npx skills**（支持大多数主流 Agent，装的时候选）
 
 ```bash
 npx skills add xiaopu-ai/xiaopu-motion-generator
 ```
 
-**手动**：把整个目录放到你的 agent 读 skill 的地方。
+**手动**：把整个目录放到你的 agent 读 skill 的地方。下面是几个常见的例子，别的 Agent 看它自己的文档（很多都认 `.agents/skills/`）。
 
 | Agent | 项目里 | 用户目录 |
 |---|---|---|
