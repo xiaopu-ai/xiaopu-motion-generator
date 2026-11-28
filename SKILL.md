@@ -16,9 +16,10 @@ description: "手里没有任何素材,从一个主题开始,用「AI 写代码 
 
 ```bash
 export SK=<本 skill 目录的绝对路径>              # 下文的 scripts/、template/ 都指这里
-cp -R "$SK/template" <proj> && cd <proj> && npm install
-bash "$SK/scripts/doctor.sh" --project <proj>   # 检查环境,缺什么装什么,直到全部打勾
-npx remotion studio                             # 先看一眼自带的 Demo 合成,知道效果库长什么样
+export PROJ="$PWD/<项目名>"                      # 项目目录也用绝对路径,下文的 <proj> 都指它
+cp -R "$SK/template" "$PROJ" && (cd "$PROJ" && npm install)
+bash "$SK/scripts/doctor.sh" --project "$PROJ"  # ✗ 是必需项,缺什么装什么直到没有 ✗;⚠ 是可选项(key、ffprobe、cv2、yt-dlp),不影响开工
+(cd "$PROJ" && npx remotion studio)             # 先看一眼自带的 Demo 合成,知道效果库长什么样
 ```
 
 - 需要 Node ≥ 18、ffmpeg、Python 3.9+(numpy、Pillow、jieba;扫二维码另需 opencv-python-headless)。

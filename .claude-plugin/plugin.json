@@ -1,6 +1,6 @@
 {
   "name": "xiaopu-motion-generator",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "只给 AI 一个主题,做出一条知识讲解视频:口播稿、人声、Remotion 代码动画、配乐音效、字幕,十一个环节每一步由你拍板。",
   "author": { "name": "xiaopu-ai" },
   "homepage": "https://github.com/xiaopu-ai/xiaopu-motion-generator",

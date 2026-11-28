@@ -50,7 +50,7 @@ xiaopu-motion-generator/
 装好 skill 以后,对 agent 说一句:
 
 ```
-按 xiaopu-motion-generator 的 README 帮我把环境装好:跑 scripts/doctor.sh,缺什么装什么,直到全部打勾。
+按 xiaopu-motion-generator 的 README 帮我把环境装好:跑 scripts/doctor.sh,把 ✗ 的必需项都装上;⚠ 是可选项,告诉我缺了哪些就行。
 ```
 
 手动装(macOS):
