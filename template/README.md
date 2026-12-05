@@ -126,3 +126,23 @@ at("s01", "关键词");      // 该词估计起帧；找不到抛错
 默认加载完整中文分片，避免换文案后掉回系统字体。固定内容的项目可用 `loadFonts({text: "全部实际文字"})` 缩减请求；改文案时要一起更新。`getFontsStatus()` 按 `document.fonts` 检查实际加载的字体字重和分片；失败或超时会取消渲染。增加字重时修改 `FONT_LOAD_PLAN`，避免浏览器合成粗体。不要用 `document.fonts.check()` 单独判断是否加载成功，它可能在字体缺失时仍返回 true。
 
 所有镜头动画由帧号驱动，不使用 CSS animation 或随机时间。扩大文字时注意安全边距、模糊滤镜和阴影的裁切；几何拉扯可用 `pull={0}` 关闭。先看每镜代表静帧，再检查进退场过程。
+
+## 效果库
+
+`src/library/` 是一套更大的画面组件库(50 个文件夹),每个文件夹一个组件或一组组件,带 `README.md`(是什么、怎么用、参数)和一个演示合成。打开 `npm run studio`,左栏 **Library** 文件夹里是全部演示(`FX-` 开头,约 75 个),挑中意的看代码、照 README 搬进自己的镜头。
+
+| 类 | 文件夹 |
+| --- | --- |
+| 底和舞台 | `paper-desk-kit`(纸桌、窗影、暗卡、软转场、镜头时间线)、`desktop-ui-kit`(桌面、App 窗口、章节卡、节点图)、`blueprint-kit`(图纸世界、3D 纸面)、`lens-paper-kit`(镜头层、做旧纸面、露脸)、`concrete-gallery`、`screen-stage`、`ripple-grid-bg`、`glitch-backdrops`、`fine-light` |
+| 字 | `editorial-typekit`(多层字效 `TitleFX`、标签、入场 `In`)、`halftone-word`、`ink-print-title`、`kinetic-text-stack`、`text-fx`、`typewriter`、`wood-plank-impact`、`corner-label`、`negate-gray`、`block-sweep` |
+| 章节 | `chapter-card`、`chapter-tag`、`chapter-title-3d`、`seg-timer` |
+| 证据和截图 | `news-anchor-flash`、`news-card`、`article-zoom`、`screenshot-flow`、`magnifier-lens`、`portrait-reveal`、`redact`(打码) |
+| 界面 | `chat-window`、`chat-card`、`terminal-window`、`app-wall`、`rank-list`、`pip-demo`、`ui-flythrough-3d`、`face-sticker`、`floating-caption` |
+| 数据和结构 | `chart-draw-glow`、`donut-3d-assemble`、`pipeline-flow`、`layer-stack`(纵深分层) |
+| 道具和结尾 | `prop-actions`(道具的动作:裂开、锁上、挂起)、`power-on-mark`、`logo-assemble-outro`、`loop-ring-outro`、`virtual-camera` |
+| 声音 | `sound-kit`(配乐压低、拍点、音效校准表 `EXPLAINER`) |
+| 封面 | `cover-kit`(3:4 / 4:3 封面、5:2 / 2.35:1 文章头图) |
+
+素材在 `public/library/`:`props/`(透明底道具图,来源和授权见 `SOURCES.md`)、`sfx/`(音效)、`fonts/`(开源字体)、`textures/`(CC0 材质)、`demo/`(演示用头像和配乐)。代码里一律 `staticFile("library/…")` 引用。
+
+注意:含 CSS 3D(`layer-stack`、`blueprint-kit` 的 3D 纸面、`lens-paper-kit` 的 `Plane`)的片子整片用 `--concurrency=1` 渲,并发会让字来回抖。

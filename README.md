@@ -16,6 +16,19 @@
 
 <br/>
 
+## 一个 Agent，从头做到尾
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/arch-dark.png">
+  <img src=".github/readme/arch-light.png" width="100%" alt="架构图:用户在上拍板;Agent 居中;左边接 Fish Audio 和 ElevenLabs 两家可选的音频服务;右边读 skill 本体、复制模板工程;下面交给 Remotion 和 ffmpeg 在本机渲染出成片" />
+</picture>
+
+整条线上只有一个 Agent：调研、写稿、写画面代码、跑脚本、渲染、自查都是它，不需要再配第二个模型。外面只接两家音频服务，Fish Audio 合成人声、ElevenLabs 出逐字时间码和配乐，都可以换成自己录音、别的转写和现成的曲子。你只在关口拍板。
+
+架构、十一步怎么走、素材库里有什么，完整说明见 **[流程总览](references/overview.md)**。
+
+<br/>
+
 ## 十一个环节，每一环都等你点头
 
 <img src=".github/readme/steps.jpg" width="100%" alt="十一张环节牌:主题、脚本、口播稿、风格帧、分镜、小样、分镜片段、样片、音乐、音效、成片" />
@@ -67,7 +80,7 @@ AI 不会一口气做到整片。每个环节交出一样能看、能听的东�
 
 <br/>
 
-## 自带的效果库
+## 自带的效果库和素材库
 
 模板里有一套调好的画面做法，直接拿来用，不用每次从头写。下面六段是模板 Demo 合成直接渲染出来的：打开 `npx remotion studio` 就能看到，改字、换图就能用。
 
@@ -88,6 +101,15 @@ AI 不会一口气做到整片。每个环节交出一样能看、能听的东�
 
 另外还有罩在整个画面上的镜头层：暗角、边缘拉扯、光晕、颗粒，让画面不像 PPT。
 
+上面六段只是入门的那几样。`template/src/library/` 里还有 50 套效果（章节卡、图表、聊天窗、新闻卡、排行榜、虚拟机位、打码、封面……），每套都在 Studio 的 Library 文件夹里有演示。素材也一起带上了：
+
+| 素材 | 带了什么 | 在哪 |
+|---|---|---|
+| 音效 | 153 个：纸、墨、木、卡片、粉笔、章节、悬疑、界面、实景 | `template/public/library/sfx/` |
+| 道具 | 75 张透明底实物图，每张都登记了来源 | `template/public/library/props/` |
+| 字体 | 18 套可再分发的开源字体 | `template/public/library/fonts/` |
+| 贴图 | 2 张 CC0 材质 | `template/public/library/textures/` |
+
 <br/>
 
 ## 先有地基，再跑十一步
@@ -102,9 +124,14 @@ AI 不会一口气做到整片。每个环节交出一样能看、能听的东�
    python3 scripts/breakdown.py refs/2026-01_讲解_某主题.mp4
    ```
    出来的是切镜、全片联系表和一份拆解文档的骨架，剩下的由 agent 逐张看图填完。
-2. **沉淀成自己的库**：拆出来的东西写成规矩（`references/`）和效果（`template/src/kit/`）。每做完一期，把这期踩的坑改进规矩里。
+2. **沉淀成自己的库**：拆出来的东西写成规矩（`references/`），能复用的画面做法写成效果、好用的音效和道具图放进素材库（`template/`）。每做完一期，把这期踩的坑改进规矩里。
 
-这个 skill 自带的就是一份现成的地基。第一期直接用，之后按你自己的口味改。
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/library-dark.png">
+  <img src=".github/readme/library-light.png" width="100%" alt="拆解流程:参考片链接、下载、切镜和联系表、看图填完拆解文档、沉淀进规矩和效果库;下面是仓库里带的效果、音效、道具、字体、贴图" />
+</picture>
+
+这个 skill 自带的就是作者拆片、做片沉淀下来的那一份地基：规矩、效果、音效、道具、字体都在。第一期直接用，之后按你自己的口味改。拆解文档本身不带：拆的是别人的片子，里面的截帧和点名不能再分发。
 
 <br/>
 
@@ -114,9 +141,9 @@ AI 不会一口气做到整片。每个环节交出一样能看、能听的东�
 xiaopu-motion-generator/
 ├── SKILL.md      # 十一个环节:每一环做什么、谁来定
 ├── README.md
-├── references/   # 规矩:写稿、画面、动效、声音、合规、自查、工程坑
+├── references/   # 流程总览 + 规矩:写稿、画面、动效、声音、合规、自查、工程坑
 ├── scripts/      # 下载拆解参考片、合成人声、排时间线、混音、审核台、检查
-├── template/     # Remotion 模板工程 + 效果库
+├── template/     # Remotion 模板工程 + 效果库 + 素材库
 └── LICENSE       # MIT
 ```
 
@@ -212,5 +239,9 @@ pip3 install numpy pillow jieba
 
 - 本 skill：MIT。
 - 模板依赖的 Remotion 另按 [Remotion License](https://www.remotion.dev/license) 授权：个人和小团队免费，达到一定规模的公司需要购买授权。
-- 字体通过 Google Fonts 加载，遵循各自的开源协议。模板自带的音效是程序合成的；要生成的那一组音效只附提示词，由你自己生成。
+- 素材库各有来源登记，随模板分发，供模板里的镜头使用：
+  - 字体：SIL OFL 1.1、Apache 2.0 或 GUST Font License，授权全文在各字体文件夹里（`template/public/library/fonts/README.md`）。
+  - 音效：程序合成，或作者用 ElevenLabs 生成（`template/public/library/sfx/README.md`）。
+  - 道具图：来自 Unsplash、Pexels、3dicons（各按其授权），或 AI 生成；逐张登记在 `template/public/library/props/SOURCES.md`。请不要把它们单独拿去做成图库或素材包。
+  - 贴图：ambientCG，CC0。
 - README 里的画面出自作者自己的视频和模板 Demo 的渲染。

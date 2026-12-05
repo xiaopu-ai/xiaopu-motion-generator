@@ -43,7 +43,7 @@
 
 ## 3. 事件表怎么来
 
-- 从镜头代码里把画面事件列出来(子代理逐镜读代码最快):每个事件写 `shot`(镜头 id,和 `src/shots.ts` 里的一致)、`kind`(动作类型,见 `scripts/data/sfx_catalog.json` 的 pools)、`start` / `peak` 表达式(只用 `at()`、`segFrom()`、数字)、`dur`、`weight`(1 次要 / 2 普通 / 3 重点)、`desc`,写进 `work/sfx_events.json`。例:`{"events": [{"shot": "ink", "kind": "text_wipe", "start": "at(\"s02\", \"顺着\") - 4", "peak": "at(\"s02\", \"顺着\") + 4", "dur": 16, "weight": 3, "desc": "大字墨迹扫出"}]}`;`scripts/eval_events.py` 算成帧号并检查每个事件在不在自己的镜头里。
+- 从镜头代码里把画面事件列出来(逐镜读 `src/shots.ts`):每个事件写 `shot`(镜头 id,和 `src/shots.ts` 里的一致)、`kind`(动作类型,见 `scripts/data/sfx_catalog.json` 的 pools)、`start` / `peak` 表达式(只用 `at()`、`segFrom()`、数字)、`dur`、`weight`(1 次要 / 2 普通 / 3 重点)、`desc`,写进 `work/sfx_events.json`。例:`{"events": [{"shot": "ink", "kind": "text_wipe", "start": "at(\"s02\", \"顺着\") - 4", "peak": "at(\"s02\", \"顺着\") + 4", "dur": 16, "weight": 3, "desc": "大字墨迹扫出"}]}`;`scripts/eval_events.py` 算成帧号并检查每个事件在不在自己的镜头里。
 - 用整片逐帧画面变化核一遍:大的画面起动有没有漏配、配了的地方画面是不是真在动。
 - 让能看图的模型抽查「音效峰值前 4 帧 / 峰值 / 后 4 帧」三帧图,判早晚。
 

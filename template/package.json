@@ -13,6 +13,7 @@
   "devDependencies": {
     "@remotion/cli": "4.0.547",
     "@remotion/google-fonts": "4.0.547",
+    "@remotion/motion-blur": "4.0.547",
     "@types/react": "19.2.7",
     "@types/react-dom": "19.2.3",
     "esbuild": "0.25.12",

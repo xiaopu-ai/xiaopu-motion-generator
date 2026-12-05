@@ -7,7 +7,7 @@ description: "手里没有任何素材,从一个主题开始,用「AI 写代码 
 
 这套流程做了一个系列的知识讲解视频,每一期都从一个词开始。它不绑定某个模型或某个 Agent:任何能读 skill、能跑命令行的 Agent 工具都能照着做。
 
-- **画面是代码**:Remotion(React)逐帧画出来,所有动画按帧驱动,跟着口播的每个字走。`template/` 是一个现成的 Remotion 工程,带一套审过的效果(多层大字、墨迹扫出、图层纵深展开、钻进窗口、镜头层……)。不要从零写特效。
+- **画面是代码**:Remotion(React)逐帧画出来,所有动画按帧驱动,跟着口播的每个字走。`template/` 是一个现成的 Remotion 工程,带一套审过的效果(`src/kit/`:多层大字、墨迹扫出、图层纵深展开、钻进窗口、镜头层……;`src/library/`:章节卡、图表、聊天窗、打码、虚拟机位、封面等更多效果)和素材库(`public/library/`:音效、道具图、字体、贴图,各有来源登记)。不要从零写特效;要用音效、道具,先在素材库里挑。
 - **时间以声音为准**:口播稿先变成人声,每个字落在第几帧就定了;画面、字幕、音效全部对着这张时间表。
 - **人守在节点上**:十一个环节,每个环节交出东西、停下来,等用户说「行」才往下;「不行」就按意见改。不要一口气做到整片——返工全会落在最贵的那一步。
 - **规矩写在 `references/`**:写稿、画面、动效、声音、合规、自查。那是一条条真踩过的坑,开工前把相关那份读完。
@@ -19,7 +19,7 @@ export SK=<本 skill 目录的绝对路径>              # 下文的 scripts/、
 export PROJ="$PWD/<项目名>"                      # 项目目录也用绝对路径,下文的 <proj> 都指它
 cp -R "$SK/template" "$PROJ" && (cd "$PROJ" && npm install)
 bash "$SK/scripts/doctor.sh" --project "$PROJ"  # ✗ 是必需项,缺什么装什么直到没有 ✗;⚠ 是可选项(key、ffprobe、cv2、yt-dlp),不影响开工
-(cd "$PROJ" && npx remotion studio)             # 先看一眼自带的 Demo 合成,知道效果库长什么样
+(cd "$PROJ" && npx remotion studio)             # 先看一眼自带的 Demo 和 Library 文件夹里的演示,知道效果库长什么样
 ```
 
 - 需要 Node ≥ 18、ffmpeg、Python 3.9+(numpy、Pillow、jieba;扫二维码另需 opencv-python-headless)。
@@ -139,10 +139,11 @@ python3 $SK/scripts/timeline.py <proj> --order "s01,s02,P,s03,…"             #
   voice/segments.json                         送 TTS 的分段
   public/voice/                               人声 mp3、TIMECODES.md、check/(逐字时间码)
   src/cues.json                               句级字幕(cues.py 生成)
-  public/sfx/  public/music/                  音效、配乐
+  public/sfx/  public/music/                  音效(混音器默认这组)、配乐
+  public/library/                             素材库:sfx/ props/ fonts/ textures/(各有 README / SOURCES)
   DESIGN.md  STORYBOARD.md                    画面规矩、分镜
   src/data.ts  src/words.ts                   时间线(脚本生成,不要手改)
-  src/shots.ts  src/kit/  src/Main.tsx        镜头、效果库、整片
+  src/shots.ts  src/kit/  src/library/  src/Main.tsx   镜头、效果库、整片
   work/                                       情绪表、music_plan / structure / sfx_events、分镜审核台、审核意见
   out/                                        渲染产出(只留最近两版)
 ```
@@ -151,7 +152,8 @@ python3 $SK/scripts/timeline.py <proj> --order "s01,s02,P,s03,…"             #
 
 | 文件 | 管什么 |
 |---|---|
-| `references/workflow.md` | 十一个环节的交付物、审核台、怎么带上一轮结论、外派其他模型、剪映草稿 |
+| `references/overview.md` | 流程总览:架构、十一步、素材库(给人看的全貌) |
+| `references/workflow.md` | 十一个环节的交付物、审核台、怎么带上一轮结论、自查、剪映草稿 |
 | `references/breakdown.md` | 拆解好视频:画面、文本、声音、动效四样怎么拆、怎么沉淀成库 |
 | `references/script.md` | 口播稿:口语、连贯、钩子、数字、判断、TTS 读法 |
 | `references/voice.md` | 人声:合成、校验、自己录、时间线 |
@@ -165,4 +167,4 @@ python3 $SK/scripts/timeline.py <proj> --order "s01,s02,P,s03,…"             #
 
 ## 许可
 
-本 skill 以 MIT 协议开源。模板依赖的 Remotion 另按 [Remotion License](https://www.remotion.dev/license) 授权(个人和小团队免费,公司超过一定人数需要买授权);字体通过 Google Fonts 加载,遵循各自的开源协议。
+本 skill 以 MIT 协议开源。模板依赖的 Remotion 另按 [Remotion License](https://www.remotion.dev/license) 授权(个人和小团队免费,公司超过一定人数需要买授权);素材库里的字体、音效、道具图、贴图各按自己的授权,见各自的 README / SOURCES。
